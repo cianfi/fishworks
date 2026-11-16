@@ -1,0 +1,5 @@
+.env
+.envrc
+/config/
+/cache/
+/media/
